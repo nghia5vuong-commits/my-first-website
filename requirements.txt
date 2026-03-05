@@ -1,0 +1,5 @@
+Flask==3.0.0
+numpy
+scikit-image
+opencv-python-headless
+gunicorn
