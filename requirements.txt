@@ -1,5 +1,8 @@
-Flask==3.0.0
+fastapi
+uvicorn
+python-multipart
+PyMuPDF
+Pillow
 numpy
 scikit-image
 opencv-python-headless
-gunicorn
